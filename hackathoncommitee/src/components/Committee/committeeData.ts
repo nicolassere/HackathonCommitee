@@ -16,48 +16,101 @@ export interface CommitteeMember {
 export const committeeData: CommitteeMember[] = [
     {
         id: 'judge-1',
-        name: 'Dr. Rafael Sotelo',
-        role: 'Juez Principal - Computación Cuántica',
+        name: 'Laura Gatti',
+        role: 'Judge',
         institution: 'Universidad de Montevideo',
-        description: 'Experto en algoritmos cuánticos y aplicaciones en optimización climática.',
-        image: '../../img/committee/judege1.jpg',
-        category: 'judges',
-        linkedin: 'https://linkedin.com'
+        description: 'Juez del Quantum Hackathon LATAM 2025.',
+        image: '/Img/committee/judge1.jpg',
+        category: 'judges'
     },
     {
         id: 'judge-2',
-        name: 'Dra. [Nombre Apellido]',
-        role: 'Juez - Ciencias del Clima',
-        institution: 'MIT Climate Lab',
-        description: 'Especialista en modelado climático y sostenibilidad ambiental.',
+        name: 'Kenny Heritter',
+        role: 'Judge',
+        institution: 'Quantum Computing Expert',
+        description: 'Juez del Quantum Hackathon LATAM 2025.',
         image: '/Img/committee/judge2.jpg',
         category: 'judges'
     },
     {
         id: 'judge-3',
-        name: 'Prof. [Nombre Apellido]',
-        role: 'Juez - Innovación Tecnológica',
-        institution: 'Stanford University',
-        description: 'Investigador en tecnologías emergentes y su impacto social.',
+        name: 'Robert Loredo',
+        role: 'Judge',
+        institution: 'Quantum Computing Expert',
+        description: 'Juez del Quantum Hackathon LATAM 2025.',
         image: '/Img/committee/judge3.jpg',
         category: 'judges'
     },
     {
         id: 'judge-4',
-        name: '[Nombre Apellido]',
-        role: 'Juez - Industria',
-        institution: 'IBM Quantum',
-        description: 'Líder en implementación de soluciones cuánticas empresariales.',
+        name: 'Serina Kaye',
+        role: 'Judge',
+        institution: 'Quantum Computing Expert',
+        description: 'Juez del Quantum Hackathon LATAM 2025.',
         image: '/Img/committee/judge4.jpg',
         category: 'judges'
     },
     {
         id: 'judge-5',
-        name: 'Dr. [Nombre Apellido]',
-        role: 'Juez - Políticas Climáticas',
-        institution: 'UN Climate Change',
-        description: 'Asesor en políticas de cambio climático y desarrollo sostenible.',
+        name: 'Matt Zanner',
+        role: 'Judge',
+        institution: 'Quantum Computing Expert',
+        description: 'Juez del Quantum Hackathon LATAM 2025.',
         image: '/Img/committee/judge5.jpg',
+        category: 'judges'
+    },
+    {
+        id: 'judge-6',
+        name: 'Salvador E. Venegas-Andraca',
+        role: 'Judge',
+        institution: 'Quantum Computing Expert',
+        description: 'Juez del Quantum Hackathon LATAM 2025.',
+        image: '/Img/committee/judge6.jpg',
+        category: 'judges'
+    },
+    {
+        id: 'judge-7',
+        name: 'Audrey Himmer',
+        role: 'Judge',
+        institution: 'Quantum Computing Expert',
+        description: 'Juez del Quantum Hackathon LATAM 2025.',
+        image: '/Img/committee/judge7.jpg',
+        category: 'judges'
+    },
+    {
+        id: 'judge-8',
+        name: 'Fernando Gomes de Oliveira',
+        role: 'Judge',
+        institution: 'Quantum Computing Expert',
+        description: 'Juez del Quantum Hackathon LATAM 2025.',
+        image: '/Img/committee/judge8.jpg',
+        category: 'judges'
+    },
+    {
+        id: 'judge-9',
+        name: 'Jose Garcia-Alonso',
+        role: 'Judge',
+        institution: 'Quantum Computing Expert',
+        description: 'Juez del Quantum Hackathon LATAM 2025.',
+        image: '/Img/committee/judge9.jpg',
+        category: 'judges'
+    },
+    {
+        id: 'judge-10',
+        name: 'Alejandro Casco Fernandez',
+        role: 'Judge',
+        institution: 'Quantum Computing Expert',
+        description: 'Juez del Quantum Hackathon LATAM 2025.',
+        image: '/Img/committee/judge10.jpg',
+        category: 'judges'
+    },
+    {
+        id: 'judge-11',
+        name: 'Dardo Goyeneche',
+        role: 'Judge',
+        institution: 'Quantum Computing Expert',
+        description: 'Juez del Quantum Hackathon LATAM 2025.',
+        image: '/Img/committee/judge11.jpg',
         category: 'judges'
     },
 

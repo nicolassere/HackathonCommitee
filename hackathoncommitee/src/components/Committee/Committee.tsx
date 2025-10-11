@@ -46,10 +46,56 @@ const Committee: React.FC = () => {
                         <div className="w-20 h-1 bg-gradient-to-r from-purple-600 to-blue-600 mx-auto rounded-full"></div>
                     </div>
 
-                    <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-8">
-                        {judges.map((judge) => (
-                            <CommitteeMemberCard key={judge.id} member={judge} />
-                        ))}
+                    {/* Foto grande centrada */}
+                    <div className="flex justify-center mb-8">
+                        <div className="relative max-w-4xl w-full rounded-2xl overflow-hidden shadow-2xl">
+                            <img
+                                src="./quantum_hackaton/img/judges/judges-group.JPG"
+                                alt="Panel de Jueces"
+                                className="w-full h-auto object-cover"
+                                loading="lazy"
+                            />
+                        </div>
+                    </div>
+
+                    {/* Lista de nombres de jueces */}
+                    <div className="max-w-4xl mx-auto">
+                        <div className="bg-white/60 backdrop-blur-sm rounded-xl p-8 shadow-lg border border-slate-200">
+                            <div className="space-y-6">
+                                {/* Fila 1 */}
+                                <div className="flex justify-center gap-4 flex-wrap">
+                                    <p className="text-slate-700 font-medium">Alejandro Casco Fernandez</p>
+                                    <span className="text-slate-400">•</span>
+                                    <p className="text-slate-700 font-medium">Rafael Sotelo</p>
+                                    <span className="text-slate-400">•</span>
+                                    <p className="text-slate-700 font-medium">Dardo Goyeneche</p>
+                                </div>
+
+                                {/* Fila 2 */}
+                                <div className="flex justify-center gap-4 flex-wrap">
+                                    <p className="text-slate-700 font-medium">Kenny Heritter</p>
+                                    <span className="text-slate-400">•</span>
+                                    <p className="text-slate-700 font-medium">Robert Loredo</p>
+                                    <span className="text-slate-400">•</span>
+                                    <p className="text-slate-700 font-medium">Matt Zanner</p>
+                                    <span className="text-slate-400">•</span>
+                                    <p className="text-slate-700 font-medium">Fernando Gomes de Oliveira</p>
+                                </div>
+
+                                {/* Fila 3 */}
+                                <div className="flex justify-center gap-4 flex-wrap">
+                                    <p className="text-slate-700 font-medium">Audrey Himmer</p>
+                                    <span className="text-slate-400">•</span>
+                                    <p className="text-slate-700 font-medium">Laura Gatti</p>
+                                    <span className="text-slate-400">•</span>
+                                    <p className="text-slate-700 font-medium">Serina Kaye</p>
+                                    <span className="text-slate-400">•</span>
+                                    <p className="text-slate-700 font-medium">Salvador E. Venegas-Andraca</p>
+                                    <span className="text-slate-400">•</span>
+                                    <p className="text-slate-700 font-medium">Jose Garcia-Alonso</p>
+                                </div>
+                            </div>
+                        </div>
                     </div>
                 </div>
 
@@ -140,7 +186,7 @@ const Committee: React.FC = () => {
                     <div className="flex justify-center mb-8">
                         <div className="relative max-w-4xl w-full rounded-2xl overflow-hidden shadow-2xl">
                             <img
-                                src="/quantum_hackaton/img/volunteers/volunteers-group.JPG"
+                                src="./quantum_hackaton/img/volunteers/volunteers-group.JPG"
                                 alt="Voluntarios del Hackathon"
                                 className="w-full h-auto object-cover"
                                 loading="lazy"
@@ -158,7 +204,7 @@ const Committee: React.FC = () => {
                                     <span className="text-slate-400">•</span>
                                     <p className="text-slate-700 font-medium">Virginia Cota</p>
                                     <span className="text-slate-400">•</span>
-                                    <p className="text-slate-700 font-medium">Valentina Penen</p>
+                                    <p className="text-slate-700 font-medium">Valentina Penén</p>
                                     <span className="text-slate-400">•</span>
                                     <p className="text-slate-700 font-medium">Paolo Portugal</p>
                                     <span className="text-slate-400">•</span>
