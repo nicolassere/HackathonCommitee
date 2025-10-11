@@ -122,7 +122,7 @@ export const committeeData: CommitteeMember[] = [
         role: 'General Chair',
         institution: 'Universidad de Montevideo',
         description: 'Presidente general del comité organizador.',
-        image: '/Img/committee/org1.jpg',
+        image: './quantum_hackaton/img/organizers/RafaelSotelo.jpg',
         category: 'organizers'
     },
     {
@@ -131,7 +131,7 @@ export const committeeData: CommitteeMember[] = [
         role: 'Co-Chair',
         institution: 'Universidad de Montevideo',
         description: 'Co-presidenta del comité organizador.',
-        image: '/Img/committee/org2.jpg',
+        image: './quantum_hackaton/img/organizers/LauraGatti.jpeg',
         category: 'organizers'
     },
     {
@@ -160,7 +160,7 @@ export const committeeData: CommitteeMember[] = [
         role: 'Press',
         institution: 'Universidad de Montevideo',
         description: 'Responsable de prensa y comunicaciones.',
-        image: '/Img/committee/org5.jpg',
+        image: './quantum_hackaton/img/organizers/SilviaIllescas.jpeg',
         category: 'organizers'
     },
     {
@@ -169,7 +169,7 @@ export const committeeData: CommitteeMember[] = [
         role: 'Press',
         institution: 'Universidad de Montevideo',
         description: 'Responsable de prensa y comunicaciones.',
-        image: '/Img/committee/org6.jpg',
+        image: './quantum_hackaton/img/organizers/MariaVictoriaFlangui.jpeg',
         category: 'organizers'
     },
     {
@@ -178,7 +178,7 @@ export const committeeData: CommitteeMember[] = [
         role: 'Press',
         institution: 'Universidad de Montevideo',
         description: 'Responsable de prensa y comunicaciones.',
-        image: '/Img/committee/org7.jpg',
+        image: './quantum_hackaton/img/organizers/MariaAnaGonzalez.jpeg',
         category: 'organizers'
     },
     // Collaborators
@@ -188,7 +188,7 @@ export const committeeData: CommitteeMember[] = [
         role: 'Collaborator - Davie',
         institution: 'Universidad de Montevideo',
         description: 'Colaboradora del evento.',
-        image: '/Img/committee/org8.jpg',
+        image: './quantum_hackaton/img/organizers/GabrielaMoor.jpeg',
         category: 'organizers'
     }
 ];
