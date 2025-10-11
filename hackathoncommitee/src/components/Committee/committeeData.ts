@@ -62,59 +62,80 @@ export const committeeData: CommitteeMember[] = [
     },
 
     // ========== ORGANIZADORES ==========
+    // Executive Committee
     {
         id: 'org-1',
-        name: 'Dra. Laura Gatti',
-        role: 'Director General',
+        name: 'Rafael Sotelo',
+        role: 'General Chair',
         institution: 'Universidad de Montevideo',
-        description: 'Líder del comité organizador y coordinador general del evento.',
-        image: '/Img/committee/org1.jpeg',
-        category: 'organizers',
-        email: 'director@hackathon.com'
+        description: 'Presidente general del comité organizador.',
+        image: '/Img/committee/org1.jpg',
+        category: 'organizers'
     },
     {
         id: 'org-2',
-        name: 'Dr. Rafael Sotelo',
-        role: 'Coordinador Técnico',
+        name: 'Laura Gatti',
+        role: 'Co-Chair',
         institution: 'Universidad de Montevideo',
-        description: 'Responsable de la infraestructura técnica y plataformas cuánticas.',
+        description: 'Co-presidenta del comité organizador.',
         image: '/Img/committee/org2.jpg',
         category: 'organizers'
     },
     {
         id: 'org-3',
-        name: '[Nombre Apellido]',
-        role: 'Directora de Comunicaciones',
+        name: 'Lucia Sibils',
+        role: 'Treasurer',
         institution: 'Universidad de Montevideo',
-        description: 'Gestión de comunicaciones, prensa y redes sociales.',
+        description: 'Tesorera del evento.',
         image: '/Img/committee/org3.jpg',
         category: 'organizers'
     },
+    // Logistics
     {
         id: 'org-4',
-        name: '[Nombre Apellido]',
-        role: 'Coordinador de Logística',
+        name: 'María José Inthamoussu',
+        role: 'Logistics',
         institution: 'Universidad de Montevideo',
-        description: 'Organización logística, espacios y recursos del evento.',
+        description: 'Coordinadora de logística del evento.',
         image: '/Img/committee/org4.jpg',
         category: 'organizers'
     },
+    // Press
     {
         id: 'org-5',
-        name: '[Nombre Apellido]',
-        role: 'Responsable de Partnerships',
-        institution: 'Quantum 2025',
-        description: 'Gestión de alianzas estratégicas y patrocinios.',
+        name: 'Silvia Illescas',
+        role: 'Press',
+        institution: 'Universidad de Montevideo',
+        description: 'Responsable de prensa y comunicaciones.',
         image: '/Img/committee/org5.jpg',
         category: 'organizers'
     },
     {
         id: 'org-6',
-        name: '[Nombre Apellido]',
-        role: 'Coordinador de Mentores',
-        institution: 'QWorld',
-        description: 'Selección y coordinación del equipo de mentores.',
+        name: 'María Victoria Flangui',
+        role: 'Press',
+        institution: 'Universidad de Montevideo',
+        description: 'Responsable de prensa y comunicaciones.',
         image: '/Img/committee/org6.jpg',
+        category: 'organizers'
+    },
+    {
+        id: 'org-7',
+        name: 'María Ana González',
+        role: 'Press',
+        institution: 'Universidad de Montevideo',
+        description: 'Responsable de prensa y comunicaciones.',
+        image: '/Img/committee/org7.jpg',
+        category: 'organizers'
+    },
+    // Collaborators
+    {
+        id: 'org-8',
+        name: 'Gabriela Moor',
+        role: 'Collaborator - Davie',
+        institution: 'Universidad de Montevideo',
+        description: 'Colaboradora del evento.',
+        image: '/Img/committee/org8.jpg',
         category: 'organizers'
     }
 ];
