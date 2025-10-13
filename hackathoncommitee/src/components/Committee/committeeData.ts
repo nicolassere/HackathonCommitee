@@ -17,7 +17,7 @@ export const committeeData: CommitteeMember[] = [
     {
         id: 'judge-1',
         name: 'Laura Gatti',
-        role: 'Judge',
+        role: 'committee.role.judge',
         institution: 'Universidad de Montevideo',
         description: 'Juez del Quantum Hackathon LATAM 2025.',
         image: '/Img/committee/judge1.jpg',
@@ -26,7 +26,7 @@ export const committeeData: CommitteeMember[] = [
     {
         id: 'judge-2',
         name: 'Kenny Heritter',
-        role: 'Judge',
+        role: 'committee.role.judge',
         institution: 'Quantum Computing Expert',
         description: 'Juez del Quantum Hackathon LATAM 2025.',
         image: '/Img/committee/judge2.jpg',
@@ -35,7 +35,7 @@ export const committeeData: CommitteeMember[] = [
     {
         id: 'judge-3',
         name: 'Robert Loredo',
-        role: 'Judge',
+        role: 'committee.role.judge',
         institution: 'Quantum Computing Expert',
         description: 'Juez del Quantum Hackathon LATAM 2025.',
         image: '/Img/committee/judge3.jpg',
@@ -44,7 +44,7 @@ export const committeeData: CommitteeMember[] = [
     {
         id: 'judge-4',
         name: 'Serina Kaye',
-        role: 'Judge',
+        role: 'committee.role.judge',
         institution: 'Quantum Computing Expert',
         description: 'Juez del Quantum Hackathon LATAM 2025.',
         image: '/Img/committee/judge4.jpg',
@@ -53,7 +53,7 @@ export const committeeData: CommitteeMember[] = [
     {
         id: 'judge-5',
         name: 'Matt Zanner',
-        role: 'Judge',
+        role: 'committee.role.judge',
         institution: 'Quantum Computing Expert',
         description: 'Juez del Quantum Hackathon LATAM 2025.',
         image: '/Img/committee/judge5.jpg',
@@ -62,7 +62,7 @@ export const committeeData: CommitteeMember[] = [
     {
         id: 'judge-6',
         name: 'Salvador E. Venegas-Andraca',
-        role: 'Judge',
+        role: 'committee.role.judge',
         institution: 'Quantum Computing Expert',
         description: 'Juez del Quantum Hackathon LATAM 2025.',
         image: '/Img/committee/judge6.jpg',
@@ -71,7 +71,7 @@ export const committeeData: CommitteeMember[] = [
     {
         id: 'judge-7',
         name: 'Audrey Himmer',
-        role: 'Judge',
+        role: 'committee.role.judge',
         institution: 'Quantum Computing Expert',
         description: 'Juez del Quantum Hackathon LATAM 2025.',
         image: '/Img/committee/judge7.jpg',
@@ -80,7 +80,7 @@ export const committeeData: CommitteeMember[] = [
     {
         id: 'judge-8',
         name: 'Fernando Gomes de Oliveira',
-        role: 'Judge',
+        role: 'committee.role.judge',
         institution: 'Quantum Computing Expert',
         description: 'Juez del Quantum Hackathon LATAM 2025.',
         image: '/Img/committee/judge8.jpg',
@@ -89,7 +89,7 @@ export const committeeData: CommitteeMember[] = [
     {
         id: 'judge-9',
         name: 'Jose Garcia-Alonso',
-        role: 'Judge',
+        role: 'committee.role.judge',
         institution: 'Quantum Computing Expert',
         description: 'Juez del Quantum Hackathon LATAM 2025.',
         image: '/Img/committee/judge9.jpg',
@@ -98,7 +98,7 @@ export const committeeData: CommitteeMember[] = [
     {
         id: 'judge-10',
         name: 'Alejandro Casco Fernandez',
-        role: 'Judge',
+        role: 'committee.role.judge',
         institution: 'Quantum Computing Expert',
         description: 'Juez del Quantum Hackathon LATAM 2025.',
         image: '/Img/committee/judge10.jpg',
@@ -107,10 +107,19 @@ export const committeeData: CommitteeMember[] = [
     {
         id: 'judge-11',
         name: 'Dardo Goyeneche',
-        role: 'Judge',
+        role: 'committee.role.judge',
         institution: 'Quantum Computing Expert',
         description: 'Juez del Quantum Hackathon LATAM 2025.',
         image: '/Img/committee/judge11.jpg',
+        category: 'judges'
+    },
+    {
+        id: 'judge-12',
+        name: 'Gustavo Juárez',
+        role: 'committee.role.judge',
+        institution: 'Quantum Computing Expert',
+        description: 'Juez del Quantum Hackathon LATAM 2025.',
+        image: '/Img/committee/judge12.jpg',
         category: 'judges'
     },
 
@@ -119,7 +128,7 @@ export const committeeData: CommitteeMember[] = [
     {
         id: 'org-1',
         name: 'Rafael Sotelo',
-        role: 'General Chair',
+        role: 'committee.role.generalChair',
         institution: 'Universidad de Montevideo',
         description: 'Presidente general del comité organizador.',
         image: './quantum_hackaton/img/organizers/RafaelSotelo.jpg',
@@ -128,7 +137,7 @@ export const committeeData: CommitteeMember[] = [
     {
         id: 'org-2',
         name: 'Laura Gatti',
-        role: 'Co-Chair',
+        role: 'committee.role.coChair',
         institution: 'Universidad de Montevideo',
         description: 'Co-presidenta del comité organizador.',
         image: './quantum_hackaton/img/organizers/LauraGatti.jpeg',
@@ -137,27 +146,27 @@ export const committeeData: CommitteeMember[] = [
     {
         id: 'org-3',
         name: 'Lucia Sibils',
-        role: 'Treasurer',
+        role: 'committee.role.treasurer',
         institution: 'Universidad de Montevideo',
         description: 'Tesorera del evento.',
-        image: '/Img/committee/org3.jpg',
+        image: './quantum_hackaton/img/organizers/LuciaSibils.jpg',
         category: 'organizers'
     },
     // Logistics
     {
         id: 'org-4',
         name: 'María José Inthamoussu',
-        role: 'Logistics',
+        role: 'committee.role.logistics',
         institution: 'Universidad de Montevideo',
         description: 'Coordinadora de logística del evento.',
-        image: '/Img/committee/org4.jpg',
+        image: './quantum_hackaton/img/organizers/MajoInthamoussu.jpeg',
         category: 'organizers'
     },
     // Press
     {
         id: 'org-5',
         name: 'Silvia Illescas',
-        role: 'Press',
+        role: 'committee.role.press',
         institution: 'Universidad de Montevideo',
         description: 'Responsable de prensa y comunicaciones.',
         image: './quantum_hackaton/img/organizers/SilviaIllescas.jpeg',
@@ -166,7 +175,7 @@ export const committeeData: CommitteeMember[] = [
     {
         id: 'org-6',
         name: 'María Victoria Flangui',
-        role: 'Press',
+        role: 'committee.role.press',
         institution: 'Universidad de Montevideo',
         description: 'Responsable de prensa y comunicaciones.',
         image: './quantum_hackaton/img/organizers/MariaVictoriaFlangui.jpeg',
@@ -175,19 +184,19 @@ export const committeeData: CommitteeMember[] = [
     {
         id: 'org-7',
         name: 'María Ana González',
-        role: 'Press',
+        role: 'committee.role.press',
         institution: 'Universidad de Montevideo',
         description: 'Responsable de prensa y comunicaciones.',
         image: './quantum_hackaton/img/organizers/MariaAnaGonzalez.jpeg',
         category: 'organizers'
     },
-    // Collaborators
+    // Volunteer Coordinator
     {
         id: 'org-8',
-        name: 'Gabriela Moor',
-        role: 'Collaborator - Davie',
+        name: 'Gabriela Moor - Davie',
+        role: 'committee.role.volunteerCoordinator',
         institution: 'Universidad de Montevideo',
-        description: 'Colaboradora del evento.',
+        description: 'Coordinadora de voluntarios del evento.',
         image: './quantum_hackaton/img/organizers/GabrielaMoor.jpeg',
         category: 'organizers'
     }

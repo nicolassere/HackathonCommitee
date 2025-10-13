@@ -2,12 +2,15 @@
 
 import React from 'react';
 import { CommitteeMember } from './committeeData';
+import { useLanguage } from '../../contexts/LanguageContext';
 
 interface CommitteeMemberCardProps {
     member: CommitteeMember;
 }
 
 const CommitteeMemberCard: React.FC<CommitteeMemberCardProps> = ({ member }) => {
+    const { t } = useLanguage();
+
     return (
         <div className="flex flex-col items-center text-center group">
             {/* Imagen */}
@@ -30,9 +33,9 @@ const CommitteeMemberCard: React.FC<CommitteeMemberCardProps> = ({ member }) => 
                 {member.name}
             </h3>
 
-            {/* Institución */}
+            {/* Rol */}
             <p className="text-sm text-slate-600">
-                {member.institution}
+                {t(member.role)}
             </p>
         </div>
     );

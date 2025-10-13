@@ -15,11 +15,11 @@ const Committee: React.FC = () => {
 
     // Separar organizadores por subgrupos
     const executiveCommittee = organizers.filter(m =>
-        m.role === 'General Chair' || m.role === 'Co-Chair' || m.role === 'Treasurer'
+        m.role === 'committee.role.generalChair' || m.role === 'committee.role.coChair' || m.role === 'committee.role.treasurer'
     );
-    const logistics = organizers.filter(m => m.role === 'Logistics');
-    const press = organizers.filter(m => m.role === 'Press');
-    const collaborators = organizers.filter(m => m.role.includes('Collaborator'));
+    const logistics = organizers.filter(m => m.role === 'committee.role.logistics');
+    const press = organizers.filter(m => m.role === 'committee.role.press');
+    const volunteerCoordinator = organizers.filter(m => m.role === 'committee.role.volunteerCoordinator');
 
     return (
         <section className="py-20 bg-slate-50">
@@ -27,10 +27,10 @@ const Committee: React.FC = () => {
                 {/* Header Principal */}
                 <div className="text-center mb-16">
                     <h1 className="text-4xl font-bold text-slate-900 mb-4">
-                        {t('committee.title') || 'Comité del Hackathon'}
+                        {t('committee.title')}
                     </h1>
                     <p className="text-xl text-slate-600 max-w-3xl mx-auto">
-                        {t('committee.subtitle') || 'Conoce a los jueces y organizadores del Quantum Hackathon LATAM 2025'}
+                        {t('committee.subtitle')}
                     </p>
                 </div>
 
@@ -40,7 +40,7 @@ const Committee: React.FC = () => {
                         <div className="inline-flex items-center gap-3 mb-4">
                             <Gavel className="w-7 h-7 text-purple-600" />
                             <h2 className="text-2xl font-bold text-slate-900">
-                                {t('committee.judges') || 'Panel de Jueces'}
+                                {t('committee.judges')}
                             </h2>
                         </div>
                         <div className="w-20 h-1 bg-gradient-to-r from-purple-600 to-blue-600 mx-auto rounded-full"></div>
@@ -80,6 +80,8 @@ const Committee: React.FC = () => {
                                     <p className="text-slate-700 font-medium">Matt Zanner</p>
                                     <span className="text-slate-400">•</span>
                                     <p className="text-slate-700 font-medium">Fernando Gomes de Oliveira</p>
+                                    <span className="text-slate-400">•</span>
+                                    <p className="text-slate-700 font-medium">Gustavo Juárez</p>
                                 </div>
 
                                 {/* Fila 3 */}
@@ -114,7 +116,7 @@ const Committee: React.FC = () => {
                         <div className="inline-flex items-center gap-3 mb-4">
                             <Users className="w-7 h-7 text-green-600" />
                             <h2 className="text-2xl font-bold text-slate-900">
-                                {t('committee.organizers') || 'Equipo Organizador'}
+                                {t('committee.organizers')}
                             </h2>
                         </div>
                         <div className="w-20 h-1 bg-gradient-to-r from-green-600 to-teal-600 mx-auto rounded-full"></div>
@@ -122,7 +124,7 @@ const Committee: React.FC = () => {
 
                     {/* Executive Committee */}
                     <div className="mb-12">
-                        <h3 className="text-xl font-semibold text-slate-800 text-center mb-6">Executive Committee</h3>
+                        <h3 className="text-xl font-semibold text-slate-800 text-center mb-6">{t('committee.executiveCommittee')}</h3>
                         <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-3 gap-8 max-w-3xl mx-auto">
                             {executiveCommittee.map((member) => (
                                 <CommitteeMemberCard key={member.id} member={member} />
@@ -132,7 +134,7 @@ const Committee: React.FC = () => {
 
                     {/* Logistics */}
                     <div className="mb-12">
-                        <h3 className="text-xl font-semibold text-slate-800 text-center mb-6">Logistics</h3>
+                        <h3 className="text-xl font-semibold text-slate-800 text-center mb-6">{t('committee.logistics')}</h3>
                         <div className="flex justify-center">
                             {logistics.map((member) => (
                                 <CommitteeMemberCard key={member.id} member={member} />
@@ -142,7 +144,7 @@ const Committee: React.FC = () => {
 
                     {/* Press */}
                     <div className="mb-12">
-                        <h3 className="text-xl font-semibold text-slate-800 text-center mb-6">Press</h3>
+                        <h3 className="text-xl font-semibold text-slate-800 text-center mb-6">{t('committee.press')}</h3>
                         <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-3 gap-8 max-w-3xl mx-auto">
                             {press.map((member) => (
                                 <CommitteeMemberCard key={member.id} member={member} />
@@ -150,15 +152,17 @@ const Committee: React.FC = () => {
                         </div>
                     </div>
 
-                    {/* Collaborators */}
-                    <div className="mb-12">
-                        <h3 className="text-xl font-semibold text-slate-800 text-center mb-6">Collaborators</h3>
-                        <div className="flex justify-center">
-                            {collaborators.map((member) => (
-                                <CommitteeMemberCard key={member.id} member={member} />
-                            ))}
+                    {/* Volunteer Coordinator */}
+                    {volunteerCoordinator.length > 0 && (
+                        <div className="mb-12">
+                            <h3 className="text-xl font-semibold text-slate-800 text-center mb-6">{t('committee.volunteerCoordinator')}</h3>
+                            <div className="flex justify-center">
+                                {volunteerCoordinator.map((member) => (
+                                    <CommitteeMemberCard key={member.id} member={member} />
+                                ))}
+                            </div>
                         </div>
-                    </div>
+                    )}
                 </div>
 
                 {/* SEPARADOR VISUAL */}
@@ -176,7 +180,7 @@ const Committee: React.FC = () => {
                         <div className="inline-flex items-center gap-3 mb-4">
                             <Heart className="w-7 h-7 text-rose-500" />
                             <h2 className="text-2xl font-bold text-slate-900">
-                                {t('committee.volunteers') || 'Voluntarios'}
+                                {t('committee.volunteers')}
                             </h2>
                         </div>
                         <div className="w-20 h-1 bg-gradient-to-r from-rose-500 to-pink-500 mx-auto rounded-full"></div>

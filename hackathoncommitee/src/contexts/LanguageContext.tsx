@@ -383,7 +383,27 @@ const translations = {
         'teams.stats.countries': 'Países',
         'nav.teams': 'Equipos',
 
+        // Committee
+        'committee.title': 'Comité del Hackathon',
+        'committee.subtitle': 'Conoce a los jueces y organizadores del Quantum Hackathon LATAM 2025',
+        'committee.judges': 'Panel de Jueces',
+        'committee.organizers': 'Equipo Organizador',
+        'committee.volunteers': 'Estudiantes Voluntarios',
+        'committee.executiveCommittee': 'Comité Ejecutivo',
+        'committee.logistics': 'Logística',
+        'committee.press': 'Prensa',
+        'committee.collaborators': 'Colaboradores',
+        'committee.volunteerCoordinator': 'Coordinación de Voluntarios',
 
+        // Committee Roles
+        'committee.role.judge': 'Juez',
+        'committee.role.generalChair': 'Director General',
+        'committee.role.coChair': 'Vicedirectora',
+        'committee.role.treasurer': 'Tesorera',
+        'committee.role.logistics': 'Logística',
+        'committee.role.press': 'Prensa',
+        'committee.role.collaborator': 'Colaborador',
+        'committee.role.volunteerCoordinator': 'Coordinadora de Voluntarios',
 
     },
     en: {
@@ -755,7 +775,29 @@ const translations = {
         'teams.stats.mentors': 'Mentors',
         'teams.stats.countries': 'Countries',
 
-        'nav.teams': 'Teams'
+        'nav.teams': 'Teams',
+
+        // Committee
+        'committee.title': 'Hackathon Committee',
+        'committee.subtitle': 'Meet the judges and organizers of the Quantum Hackathon LATAM 2025',
+        'committee.judges': 'Panel of Judges',
+        'committee.organizers': 'Organizing Team',
+        'committee.volunteers': 'Student Volunteers',
+        'committee.executiveCommittee': 'Executive Committee',
+        'committee.logistics': 'Logistics',
+        'committee.press': 'Press',
+        'committee.collaborators': 'Collaborators',
+        'committee.volunteerCoordinator': 'Volunteer Coordination',
+
+        // Committee Roles
+        'committee.role.judge': 'Judge',
+        'committee.role.generalChair': 'General Chair',
+        'committee.role.coChair': 'Co-Chair',
+        'committee.role.treasurer': 'Treasurer',
+        'committee.role.logistics': 'Logistics',
+        'committee.role.press': 'Press',
+        'committee.role.collaborator': 'Collaborator',
+        'committee.role.volunteerCoordinator': 'Volunteer Coordinator',
 
     },
 
@@ -993,6 +1035,7 @@ const translations = {
 
         // Fase de Inscrição
         'timeline.registration.name': 'Inscrição',
+        'timeline.registration.dateRange': '1 - 15 Julho 2025',
         'timeline.registration.duration': '15 dias',
         'timeline.registration.participants': 'Aberto para todos',
         'timeline.registration.primaryInfo.title': 'Requisitos',
@@ -1009,6 +1052,7 @@ const translations = {
         // Fase de Pré-seleção
         'timeline.preselection.name': 'Pré-seleção',
         'timeline.preselection.description': 'Avaliação inicial de candidatos',
+        'timeline.preselection.dateRange': '16 - 27 Julho 2025',
         'timeline.preselection.duration': '12 dias',
         'timeline.preselection.participants': 'Candidatos inscritos',
         'timeline.preselection.primaryInfo.title': 'Avaliação',
@@ -1024,6 +1068,7 @@ const translations = {
 
         // Fase de Curso QWorld
         'timeline.course.name': 'Curso QWorld',
+        'timeline.course.dateRange': '28 Julho - 4 Agosto 2025',
         'timeline.course.duration': '1 semana intensiva',
         'timeline.course.participants': 'Participantes pré-selecionados',
         'timeline.course.primaryInfo.title': 'Conteúdo',
@@ -1040,6 +1085,7 @@ const translations = {
         // Fase de Seleção Final
         'timeline.selection.name': 'Seleção Final',
         'timeline.selection.description': 'Processo de seleção definitiva de equipes',
+        'timeline.selection.dateRange': '5 Agosto - 1 Setembro 2025',
         'timeline.selection.duration': '4 semanas',
         'timeline.selection.participants': 'Graduados do curso QWorld',
         'timeline.selection.primaryInfo.title': 'Avaliação',
@@ -1055,6 +1101,7 @@ const translations = {
 
         // Fase de Hackathon
         'timeline.hackathon.name': 'Hackathon',
+        'timeline.hackathon.dateRange': '2 - 10 Outubro 2025',
         'timeline.hackathon.duration': '9 dias intensivos',
         'timeline.hackathon.participants': 'Equipes selecionadas',
         'timeline.hackathon.primaryInfo.title': 'Desenvolvimento',
@@ -1121,6 +1168,28 @@ const translations = {
         'teams.stats.countries': 'Países',
 
         'nav.teams': 'Equipes',
+
+        // Committee
+        'committee.title': 'Comitê do Hackathon',
+        'committee.subtitle': 'Conheça os juízes e organizadores do Quantum Hackathon LATAM 2025',
+        'committee.judges': 'Painel de Juízes',
+        'committee.organizers': 'Equipe Organizadora',
+        'committee.volunteers': 'Estudantes Voluntários',
+        'committee.executiveCommittee': 'Comitê Executivo',
+        'committee.logistics': 'Logística',
+        'committee.press': 'Imprensa',
+        'committee.collaborators': 'Colaboradores',
+        'committee.volunteerCoordinator': 'Coordenação de Voluntários',
+
+        // Committee Roles
+        'committee.role.judge': 'Juiz',
+        'committee.role.generalChair': 'Diretor Geral',
+        'committee.role.coChair': 'Vicediretora',
+        'committee.role.treasurer': 'Tesoureiro',
+        'committee.role.logistics': 'Logística',
+        'committee.role.press': 'Imprensa',
+        'committee.role.collaborator': 'Colaborador',
+        'committee.role.volunteerCoordinator': 'Coordenadora de Voluntários',
         },
         
 
