@@ -18,6 +18,8 @@ const translations = {
         'nav.registration': 'Registro',
         'nav.partners': 'Colaboradores',
         'nav.timetable': 'Cronograma',
+        'nav.committee': 'Comité',
+        'nav.awards': 'Premios',
 
         // Countdown
         'countdown.remaining': 'Tiempo restante',
@@ -417,6 +419,8 @@ const translations = {
         'nav.registration': 'Registration',
         'nav.partners': 'Partners',
         'nav.timetable': 'Timetable',
+        'nav.committee': 'Committee',
+        'nav.awards': 'Awards',
 
         // Hotel
         'timeTable.hotel.title': 'Event Hotel',
@@ -809,6 +813,8 @@ const translations = {
         'nav.registration': 'Inscrição',
         'nav.partners': 'Colaboradores',
         'nav.timetable': 'Cronograma',
+        'nav.committee': 'Comitê',
+        'nav.awards': 'Prêmios',
 
         'countdown.preselection': 'para a pré-seleção',
         'countdown.selection': 'para a seleção',

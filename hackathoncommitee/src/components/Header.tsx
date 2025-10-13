@@ -8,7 +8,7 @@ const Header = () => {
   const { language, setLanguage, t } = useLanguage();
 
   // Logo desde public/img - usando ruta relativa
-  const logo = "/quantum_hackaton/img/HackathonLogoHeader.png";
+  const logo = "./quantum_hackaton/img/HackathonLogoHeader.png";
 
   // Estamos siempre en la página de committee
   const currentPage = 'committee';
@@ -101,10 +101,10 @@ const Header = () => {
               </button>
 
               <button
-                onClick={() => handleNavigation('requirements')}
+                onClick={() => handleNavigation('awards')}
                 className="px-2 text-center text-slate-700 hover:text-[#a2832f] transition-all duration-300 font-medium relative group"
               >
-                {t('nav.requirements')}
+                {t('nav.awards')}
                 <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-[#a2832f] transition-all duration-300 group-hover:w-full"></span>
               </button>
 
@@ -116,7 +116,6 @@ const Header = () => {
                 <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-[#a2832f] transition-all duration-300 group-hover:w-full"></span>
               </button>
 
-              {/* Teams */}
               <button
                 onClick={handleTeamsNavigation}
                 className="px-2 text-center transition-all duration-300 font-medium relative group text-slate-700 hover:text-[#a2832f]"
@@ -130,6 +129,14 @@ const Header = () => {
                 className="px-2 text-center text-slate-700 hover:text-[#a2832f] transition-all duration-300 font-medium relative group"
               >
                 {t('nav.timetable')}
+                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-[#a2832f] transition-all duration-300 group-hover:w-full"></span>
+              </button>
+
+              <button
+                onClick={handleCommitteeNavigation}
+                className="px-2 text-center text-slate-700 hover:text-[#a2832f] transition-all duration-300 font-medium relative group"
+              >
+                {t('nav.committee')}
                 <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-[#a2832f] transition-all duration-300 group-hover:w-full"></span>
               </button>
 
@@ -221,7 +228,6 @@ const Header = () => {
                 {t('nav.registration')}
               </button>
 
-              {/* Teams para móvil */}
               <button
                 onClick={handleTeamsNavigation}
                 className="text-left text-slate-700 hover:text-[#a2832f] transition-colors font-medium"
@@ -234,6 +240,13 @@ const Header = () => {
                 className="text-left text-slate-700 hover:text-[#a2832f] transition-colors font-medium"
               >
                 {t('nav.timetable')}
+              </button>
+
+              <button
+                onClick={handleCommitteeNavigation}
+                className="text-left text-slate-700 hover:text-[#a2832f] transition-colors font-medium"
+              >
+                {t('nav.committee')}
               </button>
 
               <button
